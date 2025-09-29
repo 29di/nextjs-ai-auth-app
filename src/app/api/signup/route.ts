@@ -48,7 +48,9 @@ export async function POST(request: Request) {
 
     return new Response(JSON.stringify({ message: "User registered successfully" }), { status: 201 });
   } catch (error) {
+    console.log((error as Error).message);
     console.error("Error in sign-up route:", error);
+    
     return new Response(JSON.stringify({ message: "Internal Server Error" }), { status: 500 });
   }
 }
