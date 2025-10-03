@@ -4,6 +4,10 @@ import bcrypt from "bcryptjs";
 import dbConnect from "@/lib/dbConnect";
 import UserModel from "@/app/models/user";
 
+import dotenv from 'dotenv';
+
+dotenv.config();
+
 
 export const authOptions: NextAuthOptions = {
   providers: [
